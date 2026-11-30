@@ -27,6 +27,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 | [1260-shift-2d-grid](https://github.com/KundanGuptaa/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/KundanGuptaa/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KundanGuptaa/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KundanGuptaa/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KundanGuptaa/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/KundanGuptaa/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1406-stone-game-iii) |
@@ -356,6 +357,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 | [0347-top-k-frequent-elements](https://github.com/KundanGuptaa/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0567-permutation-in-string](https://github.com/KundanGuptaa/LeetCode/tree/master/0567-permutation-in-string) |
 | [1096-brace-expansion-ii](https://github.com/KundanGuptaa/LeetCode/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/KundanGuptaa/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/KundanGuptaa/LeetCode/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/KundanGuptaa/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/KundanGuptaa/LeetCode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -491,6 +493,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 | ------- |
 | [0155-min-stack](https://github.com/KundanGuptaa/LeetCode/tree/master/0155-min-stack) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KundanGuptaa/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KundanGuptaa/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 ## Bucket Sort
 |  |
 | ------- |
