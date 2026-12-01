@@ -120,6 +120,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 | [0004-median-of-two-sorted-arrays](https://github.com/KundanGuptaa/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/KundanGuptaa/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/KundanGuptaa/LeetCode/tree/master/0069-sqrtx) |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KundanGuptaa/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/KundanGuptaa/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KundanGuptaa/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -207,6 +208,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 | [0877-stone-game](https://github.com/KundanGuptaa/LeetCode/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/KundanGuptaa/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1140-stone-game-ii](https://github.com/KundanGuptaa/LeetCode/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KundanGuptaa/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/KundanGuptaa/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1406-stone-game-iii) |
@@ -511,6 +513,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KundanGuptaa/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/KundanGuptaa/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/KundanGuptaa/LeetCode/tree/master/3312-sorted-gcd-pair-queries) |
@@ -532,6 +535,7 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/KundanGuptaa/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/KundanGuptaa/LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/KundanGuptaa/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -703,10 +707,12 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/KundanGuptaa/LeetCode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/KundanGuptaa/LeetCode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Binary Indexed Tree
 |  |
@@ -746,4 +752,12 @@ A compilation of algorithmic exercises aimed at successful coding interview outc
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/KundanGuptaa/LeetCode/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/KundanGuptaa/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
